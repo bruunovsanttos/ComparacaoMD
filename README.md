@@ -4,7 +4,7 @@ Esta página compara duas propostas de site e fica separada dos sites institucio
 
 ## GitHub Pages
 
-O index.html na raiz do repositório abre a subpasta ComparacaoMD/. Mantenha essa estrutura ao enviar os arquivos. Configure GitHub Pages para a raiz da branch escolhida.
+Esta pasta é a raiz do repositório. O index.html contém a página completa e carrega assets/, style.css, messages.js e script.js diretamente. Configure GitHub Pages para a raiz (/) da branch escolhida. Não é necessária uma subpasta adicional ComparacaoMD.
 
 As imagens e os botões abrem os endereços públicos:
 - Versão 01: https://bruunovsanttos.github.io/MDtransportes/
@@ -14,7 +14,7 @@ A apresentação publicada funciona como site estático, sem Node.js ou servidor
 
 ## Visualização local opcional
 
-Abra o index.html da raiz no navegador ou execute Iniciar-apresentacao.cmd dentro de ComparacaoMD. O iniciador requer Node.js e mantém o servidor em http://localhost:8088/apresentacao/ até encerrar a janela com Ctrl+C.
+Abra o index.html desta pasta diretamente no navegador ou execute Iniciar-apresentacao.cmd na mesma pasta. O iniciador requer Node.js e mantém o servidor em http://localhost:8088/apresentacao/ até encerrar a janela com Ctrl+C.
 
 preview-config.json aponta para as pastas originais e V2 no Desktop, a partir da localização atual desta pasta. Esses caminhos são usados apenas pelo servidor de prévia; os botões da página usam os links públicos. Se mover os projetos, ajuste essa configuração.
 
